@@ -12,7 +12,7 @@ The edge is personalization. Every interaction trains your localized AI Taste Pr
 
 Money is the instrument. Power is the habit. We batch transactions every five seconds and route them through Jupiter to eliminate slippage and MEV extraction. We protect the downside with automated 24-hour stop-losses on Super-flips. Execution is handled silently. You focus exclusively on the narrative.
 
-The $FLIPR token aligns the economy. Holding grants privileges. Whales secure unlimited Super-flips and heavy fee discounts. Protocol revenue forces deflation through rigorous buyback and burn mechanisms. The Master Flipper leaderboard separates the tourists from the snipers, rewarding conviction with immutable achievement records.
+The $FLIPRR token aligns the economy. Holding grants privileges. Whales secure unlimited Super-flips and heavy fee discounts. Protocol revenue forces deflation through rigorous buyback and burn mechanisms. The Master Flipper leaderboard separates the tourists from the snipers, rewarding conviction with immutable achievement records.
 
 We do not predict the market. We calibrate the lens. You make the decisions. 
 
